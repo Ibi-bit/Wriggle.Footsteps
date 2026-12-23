@@ -2,6 +2,10 @@
 
 Footstep sounds for 2D games, played through [Wriggle.Sound](https://github.com/Ibi-bit/Wriggle.Sound), which it needs.
 
+[![Video: walking and running across four floor materials, and another character heard through a wall](media/footsteps.png)](media/footsteps.mp4)
+
+▶ [Watch with sound](media/footsteps.mp4): walking and running across four floor materials, and another character heard through a wall.
+
 In the Raylib scene template, build with `-p:UseWriggleSound=true -p:UseWriggleFootsteps=true`. Elsewhere, add both repositories as Git submodules next to each other and reference `Wriggle.Footsteps.csproj`.
 
 Modelled on [Presence Footsteps](https://github.com/Sollace/Presence-Footsteps): steps fire on distance covered, with walk and run takes, a scuff on stopping or turning back, a double hit on landing and a little random pitch and volume.
